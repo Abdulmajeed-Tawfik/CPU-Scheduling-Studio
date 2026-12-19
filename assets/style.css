@@ -1,0 +1,11 @@
+.stApp {background:radial-gradient(circle at 12% 0%,#172b49 0,#0b1424 38%,#08111f 100%);color:#e8eef8;}
+[data-testid="stSidebar"] {background:#0b1729;border-right:1px solid #223550;}
+.hero {padding:1.5rem 1.8rem;margin:.2rem 0 1.5rem;border:1px solid #294362;border-radius:18px;
+background:linear-gradient(120deg,rgba(26,54,91,.92),rgba(13,27,47,.88));}
+.hero .eyebrow {color:#8dbbff;letter-spacing:.16em;font-size:.72rem;font-weight:700;}
+.hero h1 {color:#f4f7fc;font-size:clamp(2rem,4vw,3.1rem);margin:.35rem 0;font-weight:800;}
+.hero h1 span {color:#69a7ff;}
+.hero p {color:#b8c7dc;margin:0;}
+[data-testid="stMetric"] {background:rgba(19,38,64,.78);border:1px solid #294362;padding:1rem;border-radius:14px;}
+.stButton>button[kind="primary"] {background:linear-gradient(90deg,#2878df,#3d9af5);color:white;border:0;border-radius:10px;font-weight:700;}
+.footer {color:#8193aa;font-size:.75rem;text-align:center;padding:2rem 0 .5rem;}
